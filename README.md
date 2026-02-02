@@ -1,4 +1,3 @@
-# student-performance-sql-analysis
 # Student Performance Analysis – Data Analysis (SQL, MySQL)
 
 ## Project Overview
